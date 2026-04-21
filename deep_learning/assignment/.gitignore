@@ -1,0 +1,19 @@
+# Data directories (too large for GitHub)
+*_matrices/
+*.fasta
+*.npz
+*.zip
+
+# Model weights
+*.pth
+perturbation_gat_best/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Output images
+*.png
+
+# Jupyter
+.ipynb_checkpoints/
